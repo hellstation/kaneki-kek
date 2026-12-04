@@ -1,0 +1,97 @@
+@import "./tokens.css";
+@import "./base.css" layer(base);
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+input::placeholder {
+  color: var(--color-muted);
+}
+
+button:disabled,
+button[aria-disabled="true"],
+input:disabled,
+select:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  width: 8px;
+}
+.no-scrollbar::-webkit-scrollbar-thumb {
+  background: var(--color-paper-3);
+  border-radius: var(--radius-pill);
+}
+.no-scrollbar::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+@keyframes fade-up {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.fade-up {
+  animation: fade-up var(--dur-long) var(--ease-out) both;
+}
+
+@keyframes pulse-soft {
+  0%,
+  100% {
+    opacity: 0.45;
+  }
+  50% {
+    opacity: 1;
+  }
+}
+
+.pulse-soft {
+  animation: pulse-soft 1.2s var(--ease-in-out) infinite;
+}
+
+@keyframes send-arrow {
+  0% {
+    transform: translateY(0);
+    opacity: 1;
+  }
+  45% {
+    transform: translateY(-9px);
+    opacity: 0;
+  }
+  46% {
+    transform: translateY(8px);
+    opacity: 0;
+  }
+  100% {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+.search-submit:hover .search-submit-arrow {
+  animation: send-arrow 0.48s var(--ease-out);
+}
+
+.dialog-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: var(--z-modal);
+  background: var(--color-overlay);
+}
+
+.dialog-panel {
+  position: fixed;
+  left: 50%;
+  top: 50%;
+  z-index: var(--z-toast);
+  width: min(92vw, 440px);
+  transform: translate(-50%, -50%);
+}

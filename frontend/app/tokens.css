@@ -1,0 +1,36 @@
+:root {
+  color-scheme: dark;
+  --text-md: 1rem;
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
+  --dur-short: 220ms;
+  --dur-long: 420ms;
+  --z-modal: 400;
+  --z-toast: 500;
+  --color-paper: #0d0d0d;
+  --color-paper-2: #1c1c1e;
+  --color-paper-3: #242426;
+  --color-ink: #f5f5f5;
+  --color-ink-2: #d0d0d0;
+  --color-muted: #858585;
+  --color-rule: #2a2a2c;
+  --color-accent: #36c879;
+  --color-focus: #36c879;
+  --color-error: #e05252;
+  --color-success: #36c879;
+  --color-warn: #e6b94f;
+  --color-overlay: rgb(13 13 13 / 0.72);
+  --swatch-green: #36C879;
+  --swatch-blue: #5B8CFF;
+  --swatch-cyan: #22D3EE;
+  --swatch-purple: #C084FC;
+  --swatch-pink: #F472B6;
+  --swatch-white: #FFFFFF;
+  --font-display: "Clash Grotesk", "Helvetica Neue", sans-serif;
+  --font-body: "Clash Grotesk", "Helvetica Neue", sans-serif;
+  --radius-card: 12px;
+  --radius-pill: 999px;
+  --rule-hair: 1px;
+  --accent: var(--color-accent);
+  --accent-soft: color-mix(in srgb, var(--accent) 16%, transparent);
+}
